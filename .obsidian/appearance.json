@@ -4,5 +4,6 @@
   "enabledCssSnippets": [
     "extended-colorschemes",
     "file-explorer-colors"
-  ]
+  ],
+  "showRibbon": true
 }
